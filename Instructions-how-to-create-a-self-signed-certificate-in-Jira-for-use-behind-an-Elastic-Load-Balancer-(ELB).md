@@ -45,4 +45,4 @@ Edit the web.xml
         </user-data-constraint>
 </security-constraint>
 ```
-
+Then restart the Jira service.
